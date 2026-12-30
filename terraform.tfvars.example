@@ -1,0 +1,12 @@
+# Safe to commit. The real terraform.tfvars is git-ignored.
+aws_region      = "us-east-2"
+aws_profile     = "YOUR_AWS_PROFILE"
+aws_bucket_name = "tf-aws-lab-CHANGEME"
+
+azure_subscription_id      = "YOUR_AZURE_SUBSCRIPTION_ID"
+azure_location             = "eastus"
+azure_storage_account_name = "tfmclabchangeme"
+
+gcp_project_id  = "YOUR_GCP_PROJECT_ID"
+gcp_region      = "us-central1"
+gcp_bucket_name = "tf-gcp-lab-CHANGEME"
